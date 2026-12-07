@@ -1,6 +1,6 @@
 
 # Behrad Badeli
-2nd year CS student. Backend (Go, Postgres), systems (C++), data analysis & ML. 
+3rd year CS student. Backend (Go, Postgres), systems (C++), data analysis & ML. 
 Math-oriented — linear algebra, abstract algebra, optimization theory. 
 NixOS packager. Linux poweruser. Currently picking up Rust.
 I build things for fun.
